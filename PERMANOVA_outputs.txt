@@ -63,3 +63,60 @@ Total    48   212474 1.00000
 
 
 
+
+
+
+
+Permutation test for adonis under reduced model
+Blocks:  strata 
+Permutation: free
+Number of permutations: 999
+
+adonis2(formula = dist.clr ~ condition/site, data = as(sample_data(ps_f2), "data.frame"), strata = site)
+         Df SumOfSqs      R2      F Pr(>F)
+Model     8    35747 0.11665 1.1224  0.249
+Residual 68   270706 0.88335              
+Total    76   306454 1.00000 
+
+
+
+
+
+
+
+$parent_call
+[1] "dist.clr ~ Condition/Colony , strata = Colony , permutations 999"
+
+$Healthy_vs_Unaffected
+         Df SumOfSqs R2 F Pr(>F)
+Model    52   183394  1         
+Residual  0        0  0         
+Total    52   183394  1         
+
+$Healthy_vs_Diseased
+         Df SumOfSqs R2 F Pr(>F)
+Model    51   210149  1         
+Residual  0        0  0         
+Total    51   210149  1         
+
+$Unaffected_vs_Diseased
+         Df SumOfSqs R2 F Pr(>F)
+Model    48   212474  1         
+Residual  0        0  0         
+Total    48   212474  1         
+
+
+
+
+Permutation test for adonis under reduced model
+Terms added sequentially (first to last)
+Permutation: free
+Number of permutations: 999
+
+adonis2(formula = dist.clr ~ colony, data = as(sample_data(ps_f2), "data.frame"), by = "terms")
+         Df SumOfSqs      R2      F Pr(>F)
+colony   52   212420 0.69316 1.0426  0.368
+Residual 24    94033 0.30684              
+Total    76   306454 1.00000    
+
+

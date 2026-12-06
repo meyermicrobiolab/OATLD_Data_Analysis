@@ -85,6 +85,7 @@ dev.off()
 # set metadata as factors
 condition<-as.character(samples$Condition)
 site<-as.character(samples$Site)
+colony<-as.character(samples$Colony)
 # permanova between groups using Aitchison distance
 dist.clr <- dist(E.clr)
 perm<-adonis2(dist.clr~condition*site,as(sample_data(ps_f2),"data.frame"),by="terms")
@@ -93,7 +94,15 @@ perm1<-adonis2(dist.clr~condition/site,as(sample_data(ps_f2),"data.frame"),strat
 print(perm1) # copy results to text file
 perm2<-pairwise.adonis2(dist.clr~Condition/Site,as(sample_data(ps_f2),"data.frame"), strata='Site')
 print(perm2) # copy results to text file
+# controlling for colony
+perm3<-adonis2(dist.clr~condition/site,as(sample_data(ps_f2),"data.frame"),strata=site)
+print(perm3)
+# copy results to text file
+perm4<-pairwise.adonis2(dist.clr~Condition/Colony,as(sample_data(ps_f2),"data.frame"), strata='Colony')
+print(perm4) # copy output to text file
 
+perm5<-adonis2(dist.clr~colony,as(sample_data(ps_f2),"data.frame"),by="terms")
+print(perm5)
 
 ### Beta Diversity Dispersion - Condition
 #calculate multivariate dispersions based on Condition

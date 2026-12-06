@@ -1,78 +1,78 @@
-Sample Name	Condition	Site	Specific Site	Con
-FLP1	Healthy	Carysfort	Carysfort South	H
-FLP2	Healthy	Carysfort	Carysfort South	H
-FLP3	Healthy	Carysfort	Carysfort South	H
-FLP4	Unaffected	Carysfort	Carysfort South	U
-FLP5	Diseased	Carysfort	Carysfort South	D
-FLP7	Unaffected	Carysfort	Carysfort South	U
-FLP8	Diseased	Carysfort	Carysfort South	D
-FLP11	Unaffected	Carysfort	Carysfort South	U
-FLP12	Diseased	Carysfort	Carysfort South	D
-FLP14	Diseased	Carysfort	Carysfort South	D
-FLP16	Unaffected	Carysfort	Carysfort South	U
-FLP31	Healthy	Carysfort	Carysfort South	H
-FLP32	Unaffected	Carysfort	Carysfort South	U
-FLP33	Diseased	Carysfort	Carysfort South	D
-FLP35	Healthy	Carysfort	Carysfort South	H
-FLP36	Healthy	Carysfort	Carysfort South	H
-FLP37	Healthy	Carysfort	Carysfort South	H
-FLP38	Healthy	Carysfort	Carysfort Main	H
-FLP39	Healthy	Carysfort	Carysfort Main	H
-FLP40	Healthy	Carysfort	Carysfort Main	H
-FLP21	Healthy	Grecian/KLDR	Key Largo Dry Rocks	H
-FLP22	Unaffected	Grecian/KLDR	Key Largo Dry Rocks	U
-FLP23	Diseased	Grecian/KLDR	Key Largo Dry Rocks	D
-FLP25	Unaffected	Grecian/KLDR	Key Largo Dry Rocks	U
-FLP26	Diseased	Grecian/KLDR	Key Largo Dry Rocks	D
-FLP28	Diseased	Grecian/KLDR	Key Largo Dry Rocks	D
-FLP30	Diseased	Grecian/KLDR	Key Largo Dry Rocks	D
-FLP41	Unaffected	Grecian/KLDR	Grecian Rocks	U
-FLP42	Diseased	Grecian/KLDR	Grecian Rocks	D
-FLP44	Unaffected	Grecian/KLDR	Grecian Rocks	U
-FLP45	Diseased	Grecian/KLDR	Grecian Rocks	D
-FLP47	Unaffected	Grecian/KLDR	Key Largo Dry Rocks	U
-FLP48	Diseased	Grecian/KLDR	Key Largo Dry Rocks	D
-FLP50	Healthy	Grecian/KLDR	Grecian Rocks	H
-FLP51	Unaffected	Grecian/KLDR	Key Largo Dry Rocks	U
-FLP53	Healthy	Grecian/KLDR	Key Largo Dry Rocks	H
-FLP54	Healthy	Grecian/KLDR	Key Largo Dry Rocks	H
-FLP55	Unaffected	Grecian/KLDR	Key Largo Dry Rocks	U
-FLP56	Diseased	Grecian/KLDR	Key Largo Dry Rocks	D
-FLP61	Healthy	Grecian/KLDR	Key Largo Dry Rocks	H
-FLP62	Unaffected	Grecian/KLDR	Key Largo Dry Rocks	U
-FLP63	Healthy	Grecian/KLDR	Grecian Rocks	H
-FLP71	Healthy	Grecian/KLDR	Grecian Rocks	H
-FLP72	Healthy	Grecian/KLDR	Grecian Rocks	H
-FLP73	Unaffected	Grecian/KLDR	Grecian Rocks	U
-FLP74	Diseased	Grecian/KLDR	Grecian Rocks	D
-FLP78	Unaffected	Grecian/KLDR	Grecian Rocks	U
-FLP79	Diseased	Grecian/KLDR	Grecian Rocks	D
-FLP58	Healthy	Looe	Looe Key	H
-FLP59	Healthy	Looe	Looe Key	H
-FLP60	Healthy	Looe	Looe Key	H
-FLP65	Healthy	Looe	Looe Key	H
-FLP66	Unaffected	Looe	Looe Key	U
-FLP67	Diseased	Looe	Looe Key	D
-FLP81	Unaffected	Looe	Looe Key	U
-FLP82	Diseased	Looe	Looe Key	D
-FLP84	Healthy	Looe	Looe Key	H
-FLP85	Healthy	Looe	Looe Key	H
-FLP86	Unaffected	Looe	Looe Key	U
-FLP87	Diseased	Looe	Looe Key	D
-FLP89	Unaffected	Looe	Looe Key	U
-FLP90	Diseased	Looe	Looe Key	D
-FLP92	Healthy	Looe	Looe Key	H
-FLP93	Healthy	Looe	Looe Key	H
-FLP94	Healthy	Looe	Looe Key	H
-FLP95	Unaffected	Looe	Looe Key	U
-FLP96	Diseased	Looe	Looe Key	D
-FLP99	Healthy	Looe	Looe Key	H
-FLP101	Unaffected	Looe	Looe Key	U
-FLP102	Diseased	Looe	Looe Key	D
-FLP104	Unaffected	Looe	Looe Key	U
-FLP105	Diseased	Looe	Looe Key	D
-FLP107	Unaffected	Looe	Looe Key	U
-FLP110	Unaffected	Looe	Looe Key	U
-FLP111	Diseased	Looe	Looe Key	D
-FLP113	Unaffected	Looe	Looe Key	U
-FLP114	Diseased	Looe	Looe Key	D
+Sample Name	Condition	Site	Specific Site	Con	Colony	Notes
+FLP1	Healthy	Carysfort	Carysfort South	H	H1	not tagged
+FLP2	Healthy	Carysfort	Carysfort South	H	H2	not tagged
+FLP3	Healthy	Carysfort	Carysfort South	H	H3	not tagged
+FLP4	Unaffected	Carysfort	Carysfort South	U	63	tag 63
+FLP5	Diseased	Carysfort	Carysfort South	D	63	tag 63
+FLP7	Unaffected	Carysfort	Carysfort South	U	4093	tag 4093
+FLP8	Diseased	Carysfort	Carysfort South	D	4093	tag 4093
+FLP11	Unaffected	Carysfort	Carysfort South	U	N-22	tag N-22
+FLP12	Diseased	Carysfort	Carysfort South	D	N-22	tag N-22
+FLP14	Diseased	Carysfort	Carysfort South	D	N-86	tag N-86
+FLP16	Unaffected	Carysfort	Carysfort South	U	N-86	tag N-86
+FLP31	Healthy	Carysfort	Carysfort South	H	H31	not tagged
+FLP32	Unaffected	Carysfort	Carysfort South	U	7500	tag 7500
+FLP33	Diseased	Carysfort	Carysfort South	D	7500	tag 7500
+FLP35	Healthy	Carysfort	Carysfort South	H	H35	not tagged
+FLP36	Healthy	Carysfort	Carysfort South	H	H36	not tagged
+FLP37	Healthy	Carysfort	Carysfort South	H	H37	not tagged
+FLP38	Healthy	Carysfort	Carysfort Main	H	H38	not tagged
+FLP39	Healthy	Carysfort	Carysfort Main	H	H39	not tagged
+FLP40	Healthy	Carysfort	Carysfort Main	H	H40	not tagged
+FLP21	Healthy	Grecian/KLDR	Key Largo Dry Rocks	H	H21	not tagged
+FLP22	Unaffected	Grecian/KLDR	Key Largo Dry Rocks	U	4573	tag 4573
+FLP23	Diseased	Grecian/KLDR	Key Largo Dry Rocks	D	4573	tag 4573
+FLP25	Unaffected	Grecian/KLDR	Key Largo Dry Rocks	U	N-79	tag N-79
+FLP26	Diseased	Grecian/KLDR	Key Largo Dry Rocks	D	N-79	tag N-79
+FLP28	Diseased	Grecian/KLDR	Key Largo Dry Rocks	D	8828	tag 8828
+FLP30	Diseased	Grecian/KLDR	Key Largo Dry Rocks	D	D30	not tagged
+FLP41	Unaffected	Grecian/KLDR	Grecian Rocks	U	N-68	tag N-68
+FLP42	Diseased	Grecian/KLDR	Grecian Rocks	D	N-68	tag N-68
+FLP44	Unaffected	Grecian/KLDR	Grecian Rocks	U	N-69	tag N-69
+FLP45	Diseased	Grecian/KLDR	Grecian Rocks	D	N-69	tag N-69
+FLP47	Unaffected	Grecian/KLDR	Key Largo Dry Rocks	U	N-77	tag N-77
+FLP48	Diseased	Grecian/KLDR	Key Largo Dry Rocks	D	N-77	tag N-77
+FLP50	Healthy	Grecian/KLDR	Grecian Rocks	H	H50	not tagged
+FLP51	Unaffected	Grecian/KLDR	Key Largo Dry Rocks	U	D30	not tagged
+FLP53	Healthy	Grecian/KLDR	Key Largo Dry Rocks	H	H51	not tagged
+FLP54	Healthy	Grecian/KLDR	Key Largo Dry Rocks	H	H54	not tagged
+FLP55	Unaffected	Grecian/KLDR	Key Largo Dry Rocks	U	7641	tag 7641
+FLP56	Diseased	Grecian/KLDR	Key Largo Dry Rocks	D	7641	tag 7641
+FLP61	Healthy	Grecian/KLDR	Key Largo Dry Rocks	H	H61	not tagged
+FLP62	Unaffected	Grecian/KLDR	Key Largo Dry Rocks	U	8828	tag 8828
+FLP63	Healthy	Grecian/KLDR	Grecian Rocks	H	H63	not tagged
+FLP71	Healthy	Grecian/KLDR	Grecian Rocks	H	H71	not tagged
+FLP72	Healthy	Grecian/KLDR	Grecian Rocks	H	H72	not tagged
+FLP73	Unaffected	Grecian/KLDR	Grecian Rocks	U	F-1116	tag F-1116
+FLP74	Diseased	Grecian/KLDR	Grecian Rocks	D	F-1116	tag F-1116
+FLP78	Unaffected	Grecian/KLDR	Grecian Rocks	U	F-7639	tag F-7639
+FLP79	Diseased	Grecian/KLDR	Grecian Rocks	D	F-7639	tag F-7639
+FLP58	Healthy	Looe	Looe Key	H	H58	not tagged
+FLP59	Healthy	Looe	Looe Key	H	H59	not tagged
+FLP60	Healthy	Looe	Looe Key	H	H60	not tagged
+FLP65	Healthy	Looe	Looe Key	H	H65	not tagged
+FLP66	Unaffected	Looe	Looe Key	U	478	tag 478
+FLP67	Diseased	Looe	Looe Key	D	478	tag 478
+FLP81	Unaffected	Looe	Looe Key	U	N-32	tag N-32
+FLP82	Diseased	Looe	Looe Key	D	N-32	tag N-32
+FLP84	Healthy	Looe	Looe Key	H	H84	not tagged
+FLP85	Healthy	Looe	Looe Key	H	H85	not tagged
+FLP86	Unaffected	Looe	Looe Key	U	D87	not tagged
+FLP87	Diseased	Looe	Looe Key	D	D87	not tagged
+FLP89	Unaffected	Looe	Looe Key	U	D90	not tagged
+FLP90	Diseased	Looe	Looe Key	D	D90	not tagged
+FLP92	Healthy	Looe	Looe Key	H	H92	not tagged
+FLP93	Healthy	Looe	Looe Key	H	4506	tag 4506
+FLP94	Healthy	Looe	Looe Key	H	4627	tag 4627
+FLP95	Unaffected	Looe	Looe Key	U	373	tag 373
+FLP96	Diseased	Looe	Looe Key	D	373	tag 373
+FLP99	Healthy	Looe	Looe Key	H	1180	tag 1180
+FLP101	Unaffected	Looe	Looe Key	U	468	tag 468
+FLP102	Diseased	Looe	Looe Key	D	468	tag 468
+FLP104	Unaffected	Looe	Looe Key	U	D105	not tagged
+FLP105	Diseased	Looe	Looe Key	D	D105	not tagged
+FLP107	Unaffected	Looe	Looe Key	U	U107	not tagged
+FLP110	Unaffected	Looe	Looe Key	U	D111	not tagged
+FLP111	Diseased	Looe	Looe Key	D	D111	not tagged
+FLP113	Unaffected	Looe	Looe Key	U	D114	not tagged
+FLP114	Diseased	Looe	Looe Key	D	D114	not tagged
